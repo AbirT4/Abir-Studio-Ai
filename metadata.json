@@ -1,0 +1,6 @@
+{
+  "name": "AbirStudio AI - Digital Studio Suite",
+  "description": "All-in-One Computer Shop & Photo Studio Automation Suite for Bangladesh: AI Passport Photo Maker, Smart ID Card Scanner Pro, Govt Job Photo & Signature Resizer, CV Builder & POS Cash Memo.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
